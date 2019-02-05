@@ -6,8 +6,6 @@ When connecting more than one device to a modem, a router is generally required.
 
 # What Is a Switch in Networking?
 A switch (such as a 10GbE switch or Gigabit PoE switch) is used to provide additional ports, expanding the capability of the router. A network switch learns the association between the MAC addresses of connected devices and its switched ports. A switch only sends data to where it needs to go, thus reducing the amount of data on the network, thereby increasing the overall performance of the connected devices while improving security. Often connected to a router, a switch will not provide routing capability and should not be connected directly to the modem unless a DHCP server is present elsewhere on the network.
-|               | Router           | Switch  |
-| ------------- |:-------------:| -----:|
-| Function      | Directs data in a network. | Allow connection to multiple devices |
+
 
 
