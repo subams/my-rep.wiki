@@ -2,7 +2,9 @@ Network layer model consist of the following three layers.
 * **The Core layer**
 * **The Distribution layer**
 * **The Access layer**
-![Network model](/images/3-Layered-Hierarchical-Model.gif) 
+
+![Network model](https://github.com/subams/Images/blob/master/3-Layered-Hierarchical-Model.gif) 
+
 Each layer plays a role and specific responsibilities are assigned to these three logical layers. These layers are same like the network layers of OSI reference model.
 
 The seven layers in OSI model describe some functions but not protocols. One protocol is could be mapped to more than one layers and more than one protocol can communicate with one layer. In the same way, using Cisco model we can build physical implementations of using hierarchical networks implementations. We can use many devices in a single layer and we can also use single device to perform functions at two layers.
